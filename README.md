@@ -1,4 +1,4 @@
-# macos-host-kevin
+# host-macos-kevin
 
 Kevin's Mac, as a downstream of [nix-dev-macos](https://github.com/Avunu/nix-dev-macos).
 It inherits everything there (toolchain, nix settings, daily auto-upgrade) and adds
@@ -8,10 +8,10 @@ Inkscape and xca from nixpkgs. (GIMP is left out: nixpkgs has no macOS build, an
 
 ```bash
 sudo nix run nix-darwin/master#darwin-rebuild -- switch \
-  --flake github:Avunu/macos-host-kevin#default --refresh --impure
+  --flake github:Avunu/host-macos-kevin#default --refresh --impure
 ```
 
-If this Mac already runs nix-dev-macos, `sudo darwin-rebuild switch --flake github:Avunu/macos-host-kevin#default --refresh --impure` does the same.
+If this Mac already runs nix-dev-macos, `sudo darwin-rebuild switch --flake github:Avunu/host-macos-kevin#default --refresh --impure` does the same.
 
 ## Updates
 
