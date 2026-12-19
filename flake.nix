@@ -18,7 +18,7 @@
       host = nix-dev-macos.lib.mkHost {
         inherit self;
         # The Mac rebuilds straight from this repository; nothing local.
-        upgradeFlake = "github:Avunu/macos-host-kevin#default";
+        upgradeFlake = "github:Avunu/host-macos-kevin#default";
         modules = [
           (
             { pkgs, ... }:
